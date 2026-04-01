@@ -1,0 +1,2 @@
+# truthshield
+Haberlerin doğruluğunu teyitleyin.
